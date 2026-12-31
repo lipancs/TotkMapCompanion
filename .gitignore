@@ -1,0 +1,19 @@
+# Local development toolchain and downloaded references
+tools/
+tmp/
+
+# Android / Gradle outputs and local configuration
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+*.apk
+*.aab
+
+.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc

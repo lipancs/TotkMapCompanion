@@ -1,0 +1,1 @@
+{"ok":true,"data":{"commands":[{"name":"help","args":"","help":"the commands"},{"name":"pos","args":"","help":"Link's position (x y z), yaw (0 along +z, 90 along +x) and map heading (clockwise from north); an error before a save is loaded"},{"name":"state","args":"","help":"game and recomp version, frame, fps, uptime, game time since the save loaded"}]}}
